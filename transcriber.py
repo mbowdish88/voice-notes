@@ -1,5 +1,7 @@
 """Transcribe audio files using OpenAI Whisper API."""
 
+from __future__ import annotations
+
 import logging
 from datetime import datetime
 from pathlib import Path
